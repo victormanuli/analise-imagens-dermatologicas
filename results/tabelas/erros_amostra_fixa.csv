@@ -1,0 +1,64 @@
+classe_real,tipo,image_id,lesion_id,previsto,prob_real,prob_prevista,dataset,dx_type,localization,n_acertos_disponiveis,n_erros_disponiveis
+akiec,acerto,ISIC_0025178,HAM_0005282,akiec,0.5304642,0.5304642,rosendahl,histo,lower extremity,28,21
+akiec,acerto,ISIC_0025358,HAM_0004398,akiec,0.9897697,0.9897697,rosendahl,histo,face,28,21
+akiec,acerto,ISIC_0025825,HAM_0002232,akiec,0.99905294,0.99905294,rosendahl,histo,face,28,21
+akiec,acerto,ISIC_0028941,HAM_0001593,akiec,0.9970214,0.9970214,rosendahl,histo,face,28,21
+akiec,acerto,ISIC_0029309,HAM_0005579,akiec,0.9988907,0.9988907,rosendahl,histo,face,28,21
+akiec,erro,ISIC_0025948,HAM_0002672,mel,0.0026962499,0.6153013,rosendahl,histo,face,28,21
+akiec,erro,ISIC_0028158,HAM_0002343,bkl,0.19772054,0.7298904,rosendahl,histo,back,28,21
+akiec,erro,ISIC_0032154,HAM_0002307,nv,0.004384554,0.8345382,rosendahl,histo,chest,28,21
+akiec,erro,ISIC_0028795,HAM_0004568,mel,0.002546939,0.8479359,rosendahl,histo,upper extremity,28,21
+akiec,erro,ISIC_0026468,HAM_0001023,nv,0.004867503,0.81158406,rosendahl,histo,hand,28,21
+bcc,acerto,ISIC_0024457,HAM_0006843,bcc,0.960658,0.960658,vidir_modern,histo,face,48,30
+bcc,acerto,ISIC_0027526,HAM_0006834,bcc,0.41226596,0.41226596,vidir_modern,histo,face,48,30
+bcc,acerto,ISIC_0028570,HAM_0002818,bcc,0.91905797,0.91905797,rosendahl,histo,back,48,30
+bcc,acerto,ISIC_0028815,HAM_0004967,bcc,0.7828483,0.7828483,rosendahl,histo,face,48,30
+bcc,acerto,ISIC_0031470,HAM_0001424,bcc,0.9612015,0.9612015,rosendahl,histo,back,48,30
+bcc,erro,ISIC_0027545,HAM_0000994,nv,0.006913719,0.82624704,vidir_modern,histo,scalp,48,30
+bcc,erro,ISIC_0028890,HAM_0005435,mel,0.34251735,0.36167988,vidir_modern,histo,back,48,30
+bcc,erro,ISIC_0028316,HAM_0001296,df,0.37160912,0.5485005,rosendahl,histo,lower extremity,48,30
+bcc,erro,ISIC_0030594,HAM_0002736,bkl,0.16505523,0.8078877,rosendahl,histo,back,48,30
+bcc,erro,ISIC_0026433,HAM_0003826,mel,0.15359531,0.7251656,rosendahl,histo,chest,48,30
+bkl,acerto,ISIC_0024623,HAM_0003458,bkl,0.9863477,0.9863477,vidir_modern,histo,chest,117,48
+bkl,acerto,ISIC_0033200,HAM_0004555,bkl,0.9311516,0.9311516,vidir_modern,histo,lower extremity,117,48
+bkl,acerto,ISIC_0028555,HAM_0002301,bkl,0.68662554,0.68662554,rosendahl,histo,scalp,117,48
+bkl,acerto,ISIC_0026526,HAM_0005146,bkl,0.9972421,0.9972421,rosendahl,histo,face,117,48
+bkl,acerto,ISIC_0031396,HAM_0004466,bkl,0.7954728,0.7954728,vidir_molemax,consensus,abdomen,117,48
+bkl,erro,ISIC_0027026,HAM_0002585,df,0.04737027,0.71488,rosendahl,histo,neck,117,48
+bkl,erro,ISIC_0031394,HAM_0000050,nv,0.05404221,0.89903975,rosendahl,histo,upper extremity,117,48
+bkl,erro,ISIC_0024312,HAM_0001359,df,0.3010097,0.42239803,rosendahl,histo,lower extremity,117,48
+bkl,erro,ISIC_0029329,HAM_0002844,nv,0.16890334,0.7501641,rosendahl,histo,back,117,48
+bkl,erro,ISIC_0025339,HAM_0006755,bcc,0.2160811,0.5968854,vidir_modern,confocal,scalp,117,48
+df,acerto,ISIC_0027008,HAM_0005276,df,0.7194728,0.7194728,vidir_modern,histo,back,16,1
+df,acerto,ISIC_0027107,HAM_0004036,df,0.8923636,0.8923636,rosendahl,histo,upper extremity,16,1
+df,acerto,ISIC_0031344,HAM_0005861,df,0.9948854,0.9948854,rosendahl,histo,lower extremity,16,1
+df,acerto,ISIC_0028346,HAM_0005861,df,0.99893695,0.99893695,rosendahl,histo,lower extremity,16,1
+df,acerto,ISIC_0025223,HAM_0000827,df,0.99931073,0.99931073,vidir_modern,consensus,upper extremity,16,1
+df,erro,ISIC_0029578,HAM_0002895,mel,0.0035495935,0.9560151,rosendahl,histo,lower extremity,16,1
+mel,acerto,ISIC_0027300,HAM_0003350,mel,0.81757164,0.81757164,vidir_modern,histo,chest,68,100
+mel,acerto,ISIC_0033333,HAM_0006445,mel,0.992299,0.992299,vidir_modern,histo,lower extremity,68,100
+mel,acerto,ISIC_0033802,HAM_0003625,mel,0.9394748,0.9394748,vidir_modern,histo,abdomen,68,100
+mel,acerto,ISIC_0033710,HAM_0004304,mel,0.9985274,0.9985274,vidir_modern,histo,upper extremity,68,100
+mel,acerto,ISIC_0028929,HAM_0000588,mel,0.58015054,0.58015054,rosendahl,histo,back,68,100
+mel,erro,ISIC_0033985,HAM_0006321,bkl,0.07500823,0.6943312,vidir_modern,histo,trunk,68,100
+mel,erro,ISIC_0033871,HAM_0000064,nv,0.062165063,0.93780726,vidir_modern,histo,lower extremity,68,100
+mel,erro,ISIC_0025708,HAM_0006593,nv,0.008652273,0.9752162,vienna_dias,histo,back,68,100
+mel,erro,ISIC_0031417,HAM_0006380,nv,0.007824268,0.9921221,rosendahl,histo,upper extremity,68,100
+mel,erro,ISIC_0030604,HAM_0002613,bkl,0.2786727,0.6883777,rosendahl,histo,lower extremity,68,100
+nv,acerto,ISIC_0025919,HAM_0001085,nv,0.9997743,0.9997743,vidir_molemax,follow_up,abdomen,895,110
+nv,acerto,ISIC_0027773,HAM_0007360,nv,0.8106243,0.8106243,vidir_molemax,follow_up,back,895,110
+nv,acerto,ISIC_0033757,HAM_0007533,nv,0.52218264,0.52218264,vidir_modern,histo,lower extremity,895,110
+nv,acerto,ISIC_0030933,HAM_0007385,nv,0.9650904,0.9650904,rosendahl,histo,scalp,895,110
+nv,acerto,ISIC_0030077,HAM_0003828,nv,0.99999416,0.99999416,vienna_dias,histo,abdomen,895,110
+nv,erro,ISIC_0028332,HAM_0006197,mel,0.054288805,0.889528,vidir_modern,histo,back,895,110
+nv,erro,ISIC_0025619,HAM_0000801,mel,0.33005115,0.6257784,vidir_modern,histo,back,895,110
+nv,erro,ISIC_0033451,HAM_0003424,mel,0.19976082,0.42519873,vidir_modern,histo,back,895,110
+nv,erro,ISIC_0029938,HAM_0001895,bkl,0.35196635,0.36259878,vienna_dias,histo,chest,895,110
+nv,erro,ISIC_0028993,HAM_0006352,bkl,0.1495316,0.8035218,rosendahl,histo,lower extremity,895,110
+vasc,acerto,ISIC_0025807,HAM_0003771,vasc,0.9999995,0.9999995,vidir_modern,histo,hand,19,2
+vasc,acerto,ISIC_0024747,HAM_0001566,vasc,0.9999981,0.9999981,vidir_modern,consensus,face,19,2
+vasc,acerto,ISIC_0031346,HAM_0001566,vasc,0.9912298,0.9912298,vidir_modern,consensus,face,19,2
+vasc,acerto,ISIC_0033991,HAM_0006852,vasc,0.99999607,0.99999607,vidir_modern,consensus,abdomen,19,2
+vasc,acerto,ISIC_0028885,HAM_0005427,vasc,1.0,1.0,vidir_molemax,consensus,back,19,2
+vasc,erro,ISIC_0029404,HAM_0002692,nv,1.514947e-07,0.9054826,vidir_modern,histo,trunk,19,2
+vasc,erro,ISIC_0030275,HAM_0002692,nv,0.24936512,0.74149746,vidir_modern,histo,trunk,19,2

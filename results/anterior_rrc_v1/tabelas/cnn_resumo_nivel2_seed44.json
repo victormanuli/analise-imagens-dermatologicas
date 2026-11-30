@@ -1,0 +1,13 @@
+{
+ "nivel": 2,
+ "seed": 44,
+ "bacc_val": 0.826306659521056,
+ "bacc_ajustada_val": 0.652613319042112,
+ "auc_val": 0.9057964065100272,
+ "melhor_epoca": 13,
+ "ultima_epoca": 18,
+ "parou_antecipado": true,
+ "segundos_treino": 110.65287685394287,
+ "pesos": "efficientnet_b0.ra_in1k",
+ "data": "2026-11-17"
+}

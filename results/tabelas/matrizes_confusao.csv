@@ -1,0 +1,286 @@
+modelo,nivel,seed,real,previsto,n,proporcao_linha,regra
+svm,1,42,resto,resto,966,0.7235955056179775,limiar congelado
+svm,1,42,resto,melanoma,369,0.27640449438202247,limiar congelado
+svm,1,42,melanoma,resto,40,0.23809523809523808,limiar congelado
+svm,1,42,melanoma,melanoma,128,0.7619047619047619,limiar congelado
+rf,1,42,resto,resto,842,0.6307116104868914,limiar congelado
+rf,1,42,resto,melanoma,493,0.3692883895131086,limiar congelado
+rf,1,42,melanoma,resto,35,0.20833333333333334,limiar congelado
+rf,1,42,melanoma,melanoma,133,0.7916666666666666,limiar congelado
+cnn,1,42,resto,resto,886,0.6636704119850187,limiar congelado
+cnn,1,42,resto,melanoma,449,0.33632958801498125,limiar congelado
+cnn,1,42,melanoma,resto,24,0.14285714285714285,limiar congelado
+cnn,1,42,melanoma,melanoma,144,0.8571428571428571,limiar congelado
+cnn,1,43,resto,resto,933,0.698876404494382,limiar congelado
+cnn,1,43,resto,melanoma,402,0.30112359550561796,limiar congelado
+cnn,1,43,melanoma,resto,24,0.14285714285714285,limiar congelado
+cnn,1,43,melanoma,melanoma,144,0.8571428571428571,limiar congelado
+cnn,1,44,resto,resto,835,0.6254681647940075,limiar congelado
+cnn,1,44,resto,melanoma,500,0.37453183520599254,limiar congelado
+cnn,1,44,melanoma,resto,20,0.11904761904761904,limiar congelado
+cnn,1,44,melanoma,melanoma,148,0.8809523809523809,limiar congelado
+svm,2,42,benigno,benigno,912,0.7549668874172185,limiar congelado
+svm,2,42,benigno,maligno,296,0.24503311258278146,limiar congelado
+svm,2,42,maligno,benigno,62,0.21016949152542372,limiar congelado
+svm,2,42,maligno,maligno,233,0.7898305084745763,limiar congelado
+rf,2,42,benigno,benigno,911,0.7541390728476821,limiar congelado
+rf,2,42,benigno,maligno,297,0.2458609271523179,limiar congelado
+rf,2,42,maligno,benigno,66,0.22372881355932203,limiar congelado
+rf,2,42,maligno,maligno,229,0.7762711864406779,limiar congelado
+cnn,2,42,benigno,benigno,988,0.8178807947019867,limiar congelado
+cnn,2,42,benigno,maligno,220,0.18211920529801323,limiar congelado
+cnn,2,42,maligno,benigno,77,0.26101694915254237,limiar congelado
+cnn,2,42,maligno,maligno,218,0.7389830508474576,limiar congelado
+cnn,2,43,benigno,benigno,997,0.8253311258278145,limiar congelado
+cnn,2,43,benigno,maligno,211,0.17466887417218543,limiar congelado
+cnn,2,43,maligno,benigno,62,0.21016949152542372,limiar congelado
+cnn,2,43,maligno,maligno,233,0.7898305084745763,limiar congelado
+cnn,2,44,benigno,benigno,894,0.7400662251655629,limiar congelado
+cnn,2,44,benigno,maligno,314,0.2599337748344371,limiar congelado
+cnn,2,44,maligno,benigno,42,0.1423728813559322,limiar congelado
+cnn,2,44,maligno,maligno,253,0.8576271186440678,limiar congelado
+svm,3,42,akiec,akiec,24,0.4897959183673469,argmax
+svm,3,42,akiec,bcc,9,0.1836734693877551,argmax
+svm,3,42,akiec,bkl,6,0.12244897959183673,argmax
+svm,3,42,akiec,df,0,0.0,argmax
+svm,3,42,akiec,mel,3,0.061224489795918366,argmax
+svm,3,42,akiec,nv,7,0.14285714285714285,argmax
+svm,3,42,akiec,vasc,0,0.0,argmax
+svm,3,42,bcc,akiec,10,0.1282051282051282,argmax
+svm,3,42,bcc,bcc,33,0.4230769230769231,argmax
+svm,3,42,bcc,bkl,6,0.07692307692307693,argmax
+svm,3,42,bcc,df,0,0.0,argmax
+svm,3,42,bcc,mel,10,0.1282051282051282,argmax
+svm,3,42,bcc,nv,19,0.24358974358974358,argmax
+svm,3,42,bcc,vasc,0,0.0,argmax
+svm,3,42,bkl,akiec,7,0.04242424242424243,argmax
+svm,3,42,bkl,bcc,1,0.006060606060606061,argmax
+svm,3,42,bkl,bkl,75,0.45454545454545453,argmax
+svm,3,42,bkl,df,2,0.012121212121212121,argmax
+svm,3,42,bkl,mel,28,0.1696969696969697,argmax
+svm,3,42,bkl,nv,52,0.3151515151515151,argmax
+svm,3,42,bkl,vasc,0,0.0,argmax
+svm,3,42,df,akiec,1,0.058823529411764705,argmax
+svm,3,42,df,bcc,4,0.23529411764705882,argmax
+svm,3,42,df,bkl,2,0.11764705882352941,argmax
+svm,3,42,df,df,4,0.23529411764705882,argmax
+svm,3,42,df,mel,0,0.0,argmax
+svm,3,42,df,nv,6,0.35294117647058826,argmax
+svm,3,42,df,vasc,0,0.0,argmax
+svm,3,42,mel,akiec,2,0.011904761904761904,argmax
+svm,3,42,mel,bcc,2,0.011904761904761904,argmax
+svm,3,42,mel,bkl,23,0.13690476190476192,argmax
+svm,3,42,mel,df,1,0.005952380952380952,argmax
+svm,3,42,mel,mel,64,0.38095238095238093,argmax
+svm,3,42,mel,nv,76,0.4523809523809524,argmax
+svm,3,42,mel,vasc,0,0.0,argmax
+svm,3,42,nv,akiec,4,0.003980099502487562,argmax
+svm,3,42,nv,bcc,7,0.006965174129353234,argmax
+svm,3,42,nv,bkl,33,0.03283582089552239,argmax
+svm,3,42,nv,df,1,0.0009950248756218905,argmax
+svm,3,42,nv,mel,27,0.026865671641791045,argmax
+svm,3,42,nv,nv,930,0.9253731343283582,argmax
+svm,3,42,nv,vasc,3,0.0029850746268656717,argmax
+svm,3,42,vasc,akiec,0,0.0,argmax
+svm,3,42,vasc,bcc,1,0.047619047619047616,argmax
+svm,3,42,vasc,bkl,0,0.0,argmax
+svm,3,42,vasc,df,0,0.0,argmax
+svm,3,42,vasc,mel,0,0.0,argmax
+svm,3,42,vasc,nv,2,0.09523809523809523,argmax
+svm,3,42,vasc,vasc,18,0.8571428571428571,argmax
+rf,3,42,akiec,akiec,31,0.6326530612244898,argmax
+rf,3,42,akiec,bcc,10,0.20408163265306123,argmax
+rf,3,42,akiec,bkl,5,0.10204081632653061,argmax
+rf,3,42,akiec,df,0,0.0,argmax
+rf,3,42,akiec,mel,3,0.061224489795918366,argmax
+rf,3,42,akiec,nv,0,0.0,argmax
+rf,3,42,akiec,vasc,0,0.0,argmax
+rf,3,42,bcc,akiec,12,0.15384615384615385,argmax
+rf,3,42,bcc,bcc,34,0.4358974358974359,argmax
+rf,3,42,bcc,bkl,15,0.19230769230769232,argmax
+rf,3,42,bcc,df,5,0.0641025641025641,argmax
+rf,3,42,bcc,mel,5,0.0641025641025641,argmax
+rf,3,42,bcc,nv,2,0.02564102564102564,argmax
+rf,3,42,bcc,vasc,5,0.0641025641025641,argmax
+rf,3,42,bkl,akiec,18,0.10909090909090909,argmax
+rf,3,42,bkl,bcc,10,0.06060606060606061,argmax
+rf,3,42,bkl,bkl,78,0.4727272727272727,argmax
+rf,3,42,bkl,df,5,0.030303030303030304,argmax
+rf,3,42,bkl,mel,41,0.24848484848484848,argmax
+rf,3,42,bkl,nv,12,0.07272727272727272,argmax
+rf,3,42,bkl,vasc,1,0.006060606060606061,argmax
+rf,3,42,df,akiec,5,0.29411764705882354,argmax
+rf,3,42,df,bcc,3,0.17647058823529413,argmax
+rf,3,42,df,bkl,3,0.17647058823529413,argmax
+rf,3,42,df,df,4,0.23529411764705882,argmax
+rf,3,42,df,mel,1,0.058823529411764705,argmax
+rf,3,42,df,nv,1,0.058823529411764705,argmax
+rf,3,42,df,vasc,0,0.0,argmax
+rf,3,42,mel,akiec,5,0.02976190476190476,argmax
+rf,3,42,mel,bcc,4,0.023809523809523808,argmax
+rf,3,42,mel,bkl,25,0.1488095238095238,argmax
+rf,3,42,mel,df,2,0.011904761904761904,argmax
+rf,3,42,mel,mel,86,0.5119047619047619,argmax
+rf,3,42,mel,nv,45,0.26785714285714285,argmax
+rf,3,42,mel,vasc,1,0.005952380952380952,argmax
+rf,3,42,nv,akiec,17,0.01691542288557214,argmax
+rf,3,42,nv,bcc,40,0.03980099502487562,argmax
+rf,3,42,nv,bkl,72,0.07164179104477612,argmax
+rf,3,42,nv,df,8,0.007960199004975124,argmax
+rf,3,42,nv,mel,129,0.12835820895522387,argmax
+rf,3,42,nv,nv,728,0.7243781094527363,argmax
+rf,3,42,nv,vasc,11,0.010945273631840797,argmax
+rf,3,42,vasc,akiec,0,0.0,argmax
+rf,3,42,vasc,bcc,2,0.09523809523809523,argmax
+rf,3,42,vasc,bkl,1,0.047619047619047616,argmax
+rf,3,42,vasc,df,0,0.0,argmax
+rf,3,42,vasc,mel,0,0.0,argmax
+rf,3,42,vasc,nv,0,0.0,argmax
+rf,3,42,vasc,vasc,18,0.8571428571428571,argmax
+cnn,3,42,akiec,akiec,28,0.5714285714285714,argmax
+cnn,3,42,akiec,bcc,6,0.12244897959183673,argmax
+cnn,3,42,akiec,bkl,8,0.16326530612244897,argmax
+cnn,3,42,akiec,df,1,0.02040816326530612,argmax
+cnn,3,42,akiec,mel,4,0.08163265306122448,argmax
+cnn,3,42,akiec,nv,2,0.04081632653061224,argmax
+cnn,3,42,akiec,vasc,0,0.0,argmax
+cnn,3,42,bcc,akiec,2,0.02564102564102564,argmax
+cnn,3,42,bcc,bcc,48,0.6153846153846154,argmax
+cnn,3,42,bcc,bkl,8,0.10256410256410256,argmax
+cnn,3,42,bcc,df,6,0.07692307692307693,argmax
+cnn,3,42,bcc,mel,7,0.08974358974358974,argmax
+cnn,3,42,bcc,nv,7,0.08974358974358974,argmax
+cnn,3,42,bcc,vasc,0,0.0,argmax
+cnn,3,42,bkl,akiec,4,0.024242424242424242,argmax
+cnn,3,42,bkl,bcc,2,0.012121212121212121,argmax
+cnn,3,42,bkl,bkl,117,0.7090909090909091,argmax
+cnn,3,42,bkl,df,3,0.01818181818181818,argmax
+cnn,3,42,bkl,mel,8,0.048484848484848485,argmax
+cnn,3,42,bkl,nv,31,0.18787878787878787,argmax
+cnn,3,42,bkl,vasc,0,0.0,argmax
+cnn,3,42,df,akiec,0,0.0,argmax
+cnn,3,42,df,bcc,0,0.0,argmax
+cnn,3,42,df,bkl,0,0.0,argmax
+cnn,3,42,df,df,16,0.9411764705882353,argmax
+cnn,3,42,df,mel,1,0.058823529411764705,argmax
+cnn,3,42,df,nv,0,0.0,argmax
+cnn,3,42,df,vasc,0,0.0,argmax
+cnn,3,42,mel,akiec,0,0.0,argmax
+cnn,3,42,mel,bcc,5,0.02976190476190476,argmax
+cnn,3,42,mel,bkl,38,0.2261904761904762,argmax
+cnn,3,42,mel,df,2,0.011904761904761904,argmax
+cnn,3,42,mel,mel,68,0.40476190476190477,argmax
+cnn,3,42,mel,nv,55,0.3273809523809524,argmax
+cnn,3,42,mel,vasc,0,0.0,argmax
+cnn,3,42,nv,akiec,1,0.0009950248756218905,argmax
+cnn,3,42,nv,bcc,10,0.009950248756218905,argmax
+cnn,3,42,nv,bkl,41,0.04079601990049751,argmax
+cnn,3,42,nv,df,3,0.0029850746268656717,argmax
+cnn,3,42,nv,mel,50,0.04975124378109453,argmax
+cnn,3,42,nv,nv,895,0.8905472636815921,argmax
+cnn,3,42,nv,vasc,5,0.004975124378109453,argmax
+cnn,3,42,vasc,akiec,0,0.0,argmax
+cnn,3,42,vasc,bcc,0,0.0,argmax
+cnn,3,42,vasc,bkl,0,0.0,argmax
+cnn,3,42,vasc,df,0,0.0,argmax
+cnn,3,42,vasc,mel,0,0.0,argmax
+cnn,3,42,vasc,nv,2,0.09523809523809523,argmax
+cnn,3,42,vasc,vasc,19,0.9047619047619048,argmax
+cnn,3,43,akiec,akiec,32,0.6530612244897959,argmax
+cnn,3,43,akiec,bcc,4,0.08163265306122448,argmax
+cnn,3,43,akiec,bkl,8,0.16326530612244897,argmax
+cnn,3,43,akiec,df,0,0.0,argmax
+cnn,3,43,akiec,mel,2,0.04081632653061224,argmax
+cnn,3,43,akiec,nv,3,0.061224489795918366,argmax
+cnn,3,43,akiec,vasc,0,0.0,argmax
+cnn,3,43,bcc,akiec,5,0.0641025641025641,argmax
+cnn,3,43,bcc,bcc,49,0.6282051282051282,argmax
+cnn,3,43,bcc,bkl,8,0.10256410256410256,argmax
+cnn,3,43,bcc,df,4,0.05128205128205128,argmax
+cnn,3,43,bcc,mel,4,0.05128205128205128,argmax
+cnn,3,43,bcc,nv,8,0.10256410256410256,argmax
+cnn,3,43,bcc,vasc,0,0.0,argmax
+cnn,3,43,bkl,akiec,5,0.030303030303030304,argmax
+cnn,3,43,bkl,bcc,1,0.006060606060606061,argmax
+cnn,3,43,bkl,bkl,112,0.6787878787878788,argmax
+cnn,3,43,bkl,df,2,0.012121212121212121,argmax
+cnn,3,43,bkl,mel,21,0.12727272727272726,argmax
+cnn,3,43,bkl,nv,24,0.14545454545454545,argmax
+cnn,3,43,bkl,vasc,0,0.0,argmax
+cnn,3,43,df,akiec,1,0.058823529411764705,argmax
+cnn,3,43,df,bcc,1,0.058823529411764705,argmax
+cnn,3,43,df,bkl,1,0.058823529411764705,argmax
+cnn,3,43,df,df,13,0.7647058823529411,argmax
+cnn,3,43,df,mel,1,0.058823529411764705,argmax
+cnn,3,43,df,nv,0,0.0,argmax
+cnn,3,43,df,vasc,0,0.0,argmax
+cnn,3,43,mel,akiec,2,0.011904761904761904,argmax
+cnn,3,43,mel,bcc,4,0.023809523809523808,argmax
+cnn,3,43,mel,bkl,30,0.17857142857142858,argmax
+cnn,3,43,mel,df,2,0.011904761904761904,argmax
+cnn,3,43,mel,mel,77,0.4583333333333333,argmax
+cnn,3,43,mel,nv,51,0.30357142857142855,argmax
+cnn,3,43,mel,vasc,2,0.011904761904761904,argmax
+cnn,3,43,nv,akiec,1,0.0009950248756218905,argmax
+cnn,3,43,nv,bcc,9,0.008955223880597015,argmax
+cnn,3,43,nv,bkl,43,0.042786069651741296,argmax
+cnn,3,43,nv,df,4,0.003980099502487562,argmax
+cnn,3,43,nv,mel,53,0.0527363184079602,argmax
+cnn,3,43,nv,nv,892,0.8875621890547264,argmax
+cnn,3,43,nv,vasc,3,0.0029850746268656717,argmax
+cnn,3,43,vasc,akiec,0,0.0,argmax
+cnn,3,43,vasc,bcc,0,0.0,argmax
+cnn,3,43,vasc,bkl,0,0.0,argmax
+cnn,3,43,vasc,df,0,0.0,argmax
+cnn,3,43,vasc,mel,0,0.0,argmax
+cnn,3,43,vasc,nv,1,0.047619047619047616,argmax
+cnn,3,43,vasc,vasc,20,0.9523809523809523,argmax
+cnn,3,44,akiec,akiec,31,0.6326530612244898,argmax
+cnn,3,44,akiec,bcc,5,0.10204081632653061,argmax
+cnn,3,44,akiec,bkl,5,0.10204081632653061,argmax
+cnn,3,44,akiec,df,1,0.02040816326530612,argmax
+cnn,3,44,akiec,mel,4,0.08163265306122448,argmax
+cnn,3,44,akiec,nv,3,0.061224489795918366,argmax
+cnn,3,44,akiec,vasc,0,0.0,argmax
+cnn,3,44,bcc,akiec,3,0.038461538461538464,argmax
+cnn,3,44,bcc,bcc,59,0.7564102564102564,argmax
+cnn,3,44,bcc,bkl,3,0.038461538461538464,argmax
+cnn,3,44,bcc,df,0,0.0,argmax
+cnn,3,44,bcc,mel,8,0.10256410256410256,argmax
+cnn,3,44,bcc,nv,5,0.0641025641025641,argmax
+cnn,3,44,bcc,vasc,0,0.0,argmax
+cnn,3,44,bkl,akiec,3,0.01818181818181818,argmax
+cnn,3,44,bkl,bcc,3,0.01818181818181818,argmax
+cnn,3,44,bkl,bkl,114,0.6909090909090909,argmax
+cnn,3,44,bkl,df,1,0.006060606060606061,argmax
+cnn,3,44,bkl,mel,22,0.13333333333333333,argmax
+cnn,3,44,bkl,nv,22,0.13333333333333333,argmax
+cnn,3,44,bkl,vasc,0,0.0,argmax
+cnn,3,44,df,akiec,0,0.0,argmax
+cnn,3,44,df,bcc,0,0.0,argmax
+cnn,3,44,df,bkl,0,0.0,argmax
+cnn,3,44,df,df,15,0.8823529411764706,argmax
+cnn,3,44,df,mel,2,0.11764705882352941,argmax
+cnn,3,44,df,nv,0,0.0,argmax
+cnn,3,44,df,vasc,0,0.0,argmax
+cnn,3,44,mel,akiec,1,0.005952380952380952,argmax
+cnn,3,44,mel,bcc,5,0.02976190476190476,argmax
+cnn,3,44,mel,bkl,31,0.18452380952380953,argmax
+cnn,3,44,mel,df,2,0.011904761904761904,argmax
+cnn,3,44,mel,mel,78,0.4642857142857143,argmax
+cnn,3,44,mel,nv,51,0.30357142857142855,argmax
+cnn,3,44,mel,vasc,0,0.0,argmax
+cnn,3,44,nv,akiec,2,0.001990049751243781,argmax
+cnn,3,44,nv,bcc,17,0.01691542288557214,argmax
+cnn,3,44,nv,bkl,30,0.029850746268656716,argmax
+cnn,3,44,nv,df,0,0.0,argmax
+cnn,3,44,nv,mel,62,0.061691542288557215,argmax
+cnn,3,44,nv,nv,891,0.8865671641791045,argmax
+cnn,3,44,nv,vasc,3,0.0029850746268656717,argmax
+cnn,3,44,vasc,akiec,0,0.0,argmax
+cnn,3,44,vasc,bcc,0,0.0,argmax
+cnn,3,44,vasc,bkl,0,0.0,argmax
+cnn,3,44,vasc,df,1,0.047619047619047616,argmax
+cnn,3,44,vasc,mel,1,0.047619047619047616,argmax
+cnn,3,44,vasc,nv,1,0.047619047619047616,argmax
+cnn,3,44,vasc,vasc,18,0.8571428571428571,argmax

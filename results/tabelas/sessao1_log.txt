@@ -1,0 +1,62 @@
+srun: job 25573 queued and waiting for resources
+srun: job 25573 has been allocated resources
+sha256 metadados: de17ec44cb25ea9c3f6378ba18d69224c740afd62e86ec2edc6a894d6aa663d3
+NaN por coluna:
+ lesion_id        0
+image_id         0
+dx               0
+dx_type          0
+age             57
+sex              0
+localization     0
+dataset          0
+age NaN: 57 | sex unknown: 57 | localization unknown: 234
+
+dataset x dx (contagem)
+ dx             akiec  bcc  bkl  df  mel    nv  vasc  total
+dataset                                                   
+rosendahl        295  296  490  30  342   803     3   2259
+vidir_modern      32  211  475  51  680  1832    82   3363
+vidir_molemax      0    2  124  30   24  3720    54   3954
+vienna_dias        0    5   10   4   67   350     3    439 
+dataset x dx (proporção por linha)
+ dx              akiec     bcc     bkl      df     mel      nv    vasc
+dataset                                                              
+rosendahl      0.1306  0.1310  0.2169  0.0133  0.1514  0.3555  0.0013
+vidir_modern   0.0095  0.0627  0.1412  0.0152  0.2022  0.5448  0.0244
+vidir_molemax  0.0000  0.0005  0.0314  0.0076  0.0061  0.9408  0.0137
+vienna_dias    0.0000  0.0114  0.0228  0.0091  0.1526  0.7973  0.0068
+
+dx_type x dx (contagem)
+ dx         akiec  bcc  bkl  df   mel    nv  vasc  total
+dx_type                                                
+confocal       0    0   69   0     0     0     0     69
+consensus      0    0  264  60     0   503    75    902
+follow_up      0    0    0   0     0  3704     0   3704
+histo        327  514  766  55  1113  2498    67   5340 
+dx_type x dx (proporção por linha)
+ dx          akiec     bcc     bkl      df     mel      nv    vasc
+dx_type                                                          
+confocal   0.0000  0.0000  1.0000  0.0000  0.0000  0.0000  0.0000
+consensus  0.0000  0.0000  0.2927  0.0665  0.0000  0.5576  0.0831
+follow_up  0.0000  0.0000  0.0000  0.0000  0.0000  1.0000  0.0000
+histo      0.0612  0.0963  0.1434  0.0103  0.2084  0.4678  0.0125
+
+Contagem por classe e conjunto (imagens)
+ conjunto  train   val  test
+dx                         
+akiec       228    50    49
+bcc         359    77    78
+bkl         769   165   165
+df           80    18    17
+mel         779   166   168
+nv         4694  1006  1005
+vasc        100    21    21
+
+Imagens: {'train': 7009, 'val': 1503, 'test': 1503} {'train': 0.6999, 'val': 0.1501, 'test': 0.1501}
+Lesões: {'test': 1118, 'train': 5230, 'val': 1122}
+
+sha256 dos splits:
+train 4b0070b5ded5eed84e2f447373577b4b8eb6f7eb0044b6708e512d34a2dd6f41
+val ec66356f56cffb04ac9c5c46c736fb67e942a42c9bebdfb76682f72e0e8e8d95
+test 537359a6a979fdced837ff504414e2dd76d44a6d15e9943849355fb19e04c6c6

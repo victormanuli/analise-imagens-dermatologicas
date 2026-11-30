@@ -1,0 +1,63 @@
+{
+ "gpu": "Tesla T4",
+ "torch": "2.15.0+cu132",
+ "data": "2026-11-18 08:40:46.779389",
+ "n_teste": 1503,
+ "verificacao_validacao": [
+  {
+   "nivel": 1,
+   "seed": 42,
+   "dif_max_prob_val": 2.980117796980153e-08,
+   "y_pred_val_identico": true
+  },
+  {
+   "nivel": 1,
+   "seed": 43,
+   "dif_max_prob_val": 2.9779815724495506e-08,
+   "y_pred_val_identico": true
+  },
+  {
+   "nivel": 1,
+   "seed": 44,
+   "dif_max_prob_val": 2.9798889134013962e-08,
+   "y_pred_val_identico": true
+  },
+  {
+   "nivel": 2,
+   "seed": 42,
+   "dif_max_prob_val": 2.975463864185457e-08,
+   "y_pred_val_identico": true
+  },
+  {
+   "nivel": 2,
+   "seed": 43,
+   "dif_max_prob_val": 2.9571533222139124e-08,
+   "y_pred_val_identico": true
+  },
+  {
+   "nivel": 2,
+   "seed": 44,
+   "dif_max_prob_val": 2.9800415024539006e-08,
+   "y_pred_val_identico": true
+  },
+  {
+   "nivel": 3,
+   "seed": 42,
+   "dif_max_prob_val": 2.9724121053398278e-08,
+   "y_pred_val_identico": true
+  },
+  {
+   "nivel": 3,
+   "seed": 43,
+   "dif_max_prob_val": 2.9745483409726603e-08,
+   "y_pred_val_identico": true
+  },
+  {
+   "nivel": 3,
+   "seed": 44,
+   "dif_max_prob_val": 2.976074220395475e-08,
+   "y_pred_val_identico": true
+  }
+ ],
+ "hash_test_csv": "537359a6a979fdced837ff504414e2dd76d44a6d15e9943849355fb19e04c6c6"
+}

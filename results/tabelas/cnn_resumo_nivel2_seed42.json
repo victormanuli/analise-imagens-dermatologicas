@@ -1,0 +1,16 @@
+{
+ "nivel": 2,
+ "seed": 42,
+ "bacc_val": 0.7725791893492793,
+ "bacc_ajustada_val": 0.5451583786985585,
+ "auc_val": 0.8799311764871802,
+ "melhor_epoca": 10,
+ "ultima_epoca": 15,
+ "parou_antecipado": true,
+ "segundos_treino": 482.97767186164856,
+ "pesos": "efficientnet_b0.ra_in1k",
+ "gpu": "Tesla T4",
+ "aug": "v2_centercrop_antes_do_rrc",
+ "drop_last": false,
+ "data": "2026-11-17"
+}
