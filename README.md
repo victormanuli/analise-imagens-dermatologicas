@@ -47,11 +47,11 @@ Ele contém 10.015 imagens dermatoscópicas de 600×450 pixels, correspondentes 
 
 1. **Divisão dos Dados** - divisão **por lesão** (e não por imagem) com `StratifiedGroupKFold` (20 partes, semente 42): 70% treino, 15% validação e 15% teste, sem nenhuma lesão em mais de um conjunto.
 2. **Pré-processamento** - remoção de pelos pelo método **DullRazor** e correção de cor pelo método **Shades of Gray**, aplicados a cada imagem isoladamente.
-3. **Segmentação** — limiarização de **Otsu** no canal azul do RGB, com elipse central como substituta quando a segmentação falha.
+3. **Segmentação** - limiarização de **Otsu** no canal azul do RGB, com elipse central como substituta quando a segmentação falha.
 4. **Extração de Atributos** - 54 atributos de assimetria, forma, tamanho, cor (HSV e Lab), textura (GLCM e LBP) e um indicador de falha de segmentação.
 5. **Modelos Clássicos** - SVM (kernel RBF) e Random Forest, com 12 configurações de hiperparâmetros cada, escolhidas pela acurácia balanceada na validação.
 6. **CNN** - ajuste fino da EfficientNet-B0 (`timm`) em duas etapas, com perda ponderada por 1/√n por classe, *augmentation* (giros, rotação, recorte com ampliação, brilho e contraste) e *early stopping*; sementes 42, 43 e 44.
-7. **Limiares de Decisão** — escolhidos na validação: índice de Youden no nível 2 e maior limiar com sensibilidade ≥ 0,85 no nível 1.
+7. **Limiares de Decisão** - escolhidos na validação: índice de Youden no nível 2 e maior limiar com sensibilidade ≥ 0,85 no nível 1.
 8. **Avaliação** - acurácia balanceada (BACC), BACC ajustada ao acaso, AUC, F1 macro e *recall* por classe, com intervalos de confiança de 95% por *bootstrap* de lesões (1.000 reamostragens), diferenças pareadas entre modelos e teste de McNemar. O conjunto de teste foi lido uma única vez, depois do congelamento dos modelos.
 
 ## Principais Resultados
